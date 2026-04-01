@@ -8,7 +8,7 @@ const CheckoutPage: React.FC = () => {
     e.preventDefault();
     console.log('Payment processed. Generating ticket...');
     navigate('/confirmation');
-  };
+  }; 
 
   return (
     <div className="p-8 max-w-md mx-auto font-sans">
